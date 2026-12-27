@@ -1,0 +1,8 @@
+# Dev profile: in-memory H2 in PostgreSQL compatibility mode, no Docker needed.
+# Flyway runs the SAME migrations used in production, so the schema is identical.
+# Run with: ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+spring:
+  datasource:
+    url: jdbc:h2:mem:event_tickets;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    username: sa
+    password:

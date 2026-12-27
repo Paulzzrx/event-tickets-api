@@ -1,0 +1,21 @@
+# Build output
+target/
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Local secrets (use .env.example as the template)
+.env
